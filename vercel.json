@@ -36,6 +36,21 @@
       "source": "/hasil",
       "destination": "/#prestasi",
       "permanent": false
+    },
+    {
+      "source": "/prestasi/",
+      "destination": "/#prestasi",
+      "permanent": false
+    },
+    {
+      "source": "/daftar/",
+      "destination": "/#daftar",
+      "permanent": false
+    },
+    {
+      "source": "/hasil/",
+      "destination": "/#prestasi",
+      "permanent": false
     }
   ]
 }
