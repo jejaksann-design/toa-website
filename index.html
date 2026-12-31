@@ -416,11 +416,12 @@ svg.querySelectorAll('.pv').forEach(function(p){p.addEventListener('click',funct
         <span>💰 Bank Syariah Indonesia (BSI)<br><b style="font-size:1.2rem;letter-spacing:.04em">7134679772</b><br>a.n. Ali Akbar</span>
         <button type="button" class="btn ghost" id="lb-ru-copy">Salin nomor</button>
       </div>
+      <p style="margin:0">📅 <b>Deadline: Jumat, 1 Januari 2027, pukul 20.00 WIB.</b> Lewat dari waktu tersebut belum bisa lanjut ke periode 101.</p>
       <span style="font-size:.9rem">Ada kendala? <a href="https://wa.me/6282314090180?text=Assalamu%27alaikum%20admin%2C%20saya%20ada%20kendala%20registrasi%20ulang%20TO101." target="_blank" rel="noopener">Hubungi admin TOA</a></span>
       <p style="margin:0;font-style:italic">Sampai berjumpa di periode 101 dengan semangat baru, target baru, dan hafalan yang mutqin. Aamiin.</p>
     </div>
 <script>
-(function(){var D=null,box=document.getElementById('lb-ru');
+(function(){var D=Date.parse('2027-01-01T20:00:00+07:00'),box=document.getElementById('lb-ru');
   if(D&&Date.now()>D){box.hidden=true;window.RU_CLOSED=true}
   document.getElementById('lb-ru-copy').addEventListener('click',function(){var b=this;
     function ok(){b.textContent='Tersalin ✓';setTimeout(function(){b.textContent='Salin nomor'},1800)}
@@ -452,7 +453,7 @@ svg.querySelectorAll('.pv').forEach(function(p){p.addEventListener('click',funct
       <div class="lb-bars" id="lb-c-bars"></div>
       <p class="meta" id="lb-c-meta"></p>
       <button class="lb-certbtn" type="button" id="lb-certbtn">🎓 Lihat syahadah digital</button>
-      <div class="lb-reg" id="lb-c-regbox"><p>Untuk lanjut ke periode berikutnya, silakan registrasi ulang lewat form berikut.</p><a id="lb-c-reg" href="#" target="_blank" rel="noopener"></a><p style="font-size:.88rem;margin:0">Lalu transfer <b>bukti komitmen Rp50.000+</b> ke BSI <b>7134679772</b> a.n. Ali Akbar.</p><p style="font-size:.85rem;margin:0">Ada kendala? <a id="lb-c-adm" href="https://wa.me/6282314090180" target="_blank" rel="noopener">Hubungi admin TOA</a></p></div>
+      <div class="lb-reg" id="lb-c-regbox"><p>Untuk lanjut ke periode berikutnya, silakan registrasi ulang lewat form berikut.</p><a id="lb-c-reg" href="#" target="_blank" rel="noopener"></a><p style="font-size:.88rem;margin:0">Lalu transfer <b>bukti komitmen Rp50.000+</b> ke BSI <b>7134679772</b> a.n. Ali Akbar. Deadline Jumat, 1 Januari 2027, 20.00 WIB.</p><p style="font-size:.85rem;margin:0">Ada kendala? <a id="lb-c-adm" href="https://wa.me/6282314090180" target="_blank" rel="noopener">Hubungi admin TOA</a></p></div>
     </div>
   </dialog>
 
